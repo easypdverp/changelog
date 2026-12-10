@@ -1,5 +1,107 @@
 # Histórico de Atualizações
 
+## 10/12/2026
+
+### 🚀 Novidades
+
+- **Agenda da rede:** os eventos criados pela rede agora aparecem na agenda da loja, em modo somente leitura.
+- **Checklists de suprimentos:** nova funcionalidade completa de checklists! Agora é possível cadastrar modelos de checklist na loja, responder e finalizar execuções, consultar o histórico de execuções com detalhes, e visualizar numa lista unificada os checklists da rede e da loja (com indicação da origem de cada um). Modelos já respondidos não exibem mais a opção de remoção.
+- **Gestão de usuários:** o gerenciamento de usuários foi unificado, com correções no envio de convites por tipo e papel.
+- **Mídia Digital:** agora é possível aprovar e gerenciar TVs diretamente pela plataforma.
+
+### ✨ Melhorias
+
+- **Checklists:** a lista de modelos agora indica quais já possuem execução registrada, e exibe um resumo das execuções realizadas. A pontuação do checklist fecha em 100, questões podem zerar a nota, e é possível configurar opções de foto, comentário e instrução em cada item.
+
+### 🐛 Correções
+
+- **Formulários (tema escuro):** corrigida a exibição do campo de parcelas vazio e do texto digitado nos campos de seleção no tema escuro.
+- **Pagamentos:** corrigida a exibição das informações de PDV e Terminal.
+- **Pedido de venda:** removida uma margem extra que aparecia no topo do formulário de criação.
+- **Planograma:** o indicador de quantidade agora se expande corretamente sem vazar para fora do fundo. Além disso, as opções de criação ficam bloqueadas até que o ponto de venda seja selecionado.
+
+---
+
+## 09/12/2026
+
+### 🚀 Novidades
+
+- **Mídia Digital:** a TV aprovada agora é automaticamente vinculada à sua instalação, e é possível renovar ou revogar a sessão de dispositivos instalados. Também é possível ativar novas instalações por código.
+- **Aprovação de comunicados:** ao publicar um comunicado, a notificação (sino) é confirmada automaticamente para os destinatários.
+
+### 🐛 Correções
+
+- **Estoque:** corrigido o registro de ocorrência de falha em devoluções.
+- **Fiscal:** a ciência fiscal agora é confirmada automaticamente após a conclusão da operação.
+
+---
+
+## 08/12/2026
+
+### 🚀 Novidades
+
+- **Mídia Digital:** nova área para administrar campanhas, TVs e música nas lojas. É possível publicar campanhas e gerenciar comandos das telas.
+- **Checklists:** os modelos de checklist da rede chegam automaticamente para as lojas como somente leitura. As execuções de modelos da rede ficam pendentes de envio à Central.
+- **Pagamentos:** agora é possível configurar o gateway de pagamento por empresa e a maquininha por bandeira, com contrato opcional na captura.
+
+---
+
+## 06/12/2026
+
+### 🚀 Novidades
+
+- **Mídia Digital:** nova seção para administrar campanhas, TVs e música diretamente pela plataforma.
+
+### 🐛 Correções
+
+- **Pontuação na barra de navegação:** a pontuação da rede não aparece mais quando não está configurada.
+
+---
+
+## 04/12/2026
+
+### 🚀 Novidades
+
+- **Pagamentos:** agora é possível configurar credenciamentos e canais de pagamento separadamente para cada PDV.
+- **Assistente de IA:** o acesso ao chat de IA agora é controlado por permissão específica, garantindo que apenas usuários autorizados possam utilizá-lo.
+
+### ✨ Melhorias
+
+- **Abastecimento:** a listagem de itens agora pode ser ordenada pelas colunas "No PDV" e "Qtd abastecida".
+
+### 🐛 Correções
+
+- **Dashboard:** corrigido o alinhamento da faixa de abas no cabeçalho.
+- **Etiquetas:** ao importar um PDF, apenas os itens presentes no arquivo são registrados no planograma.
+
+---
+
+## 03/12/2026
+
+### 🐛 Correções
+
+- **Etiquetas:** corrigido o tamanho do código de barras EAN-8 na impressão de etiquetas.
+
+---
+
+## 25/11/2026
+
+### 🚀 Novidades
+
+- **Integração Merx:** agora é possível configurar as credenciais da jornada por loja e consultar um histórico unificado com identificações e eventos de venda.
+
+### 🐛 Correções
+
+- **Dashboard:** corrigida a exibição do faturamento do mês no resumo por ponto de venda.
+
+---
+
+## 24/11/2026
+
+### ✨ Melhorias
+
+- **Dashboard:** o resumo por ponto de venda ficou mais compacto e as abas foram aproximadas do topo da página para melhor navegação.
+
 ## 15/11/2026
 
 ### 🚀 Novidades
