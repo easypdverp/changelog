@@ -1,5 +1,103 @@
 # Histórico de Atualizações
 
+## 15/12/2026
+
+### 🚀 Novidades
+
+- **Recebimento de compras:** uma ordem de compra agora pode receber várias notas fiscais, e o saldo pendente é atualizado automaticamente a cada conferência realizada.
+- **Recusa na entrega:** agora é possível recusar total ou parcialmente uma entrega diretamente no recebimento.
+- **Planograma:** os totais exibidos na lateral (itens ativos, inativos etc.) agora funcionam como filtros — clique em um deles para ver apenas os produtos daquele grupo.
+
+### ✨ Melhorias
+
+- **Produtos:** a tela de produto agora separa a visualização da edição. Além disso, ficou mais fácil copiar o código de barras com um clique.
+- **Ocorrências:** ao excluir um item durante a criação de uma ocorrência, os demais produtos da lista são preservados corretamente.
+
+### 🐛 Correções
+
+- **Pagamentos via Pix:** a opção de Pix no PDV pela Pag.ai passa a ser mantida mesmo quando as credenciais ainda não foram configuradas.
+- **Lançamento de estoque (NF-e de entrada):** o custo dos itens agora inclui corretamente os impostos "por fora" ao registrar a entrada no estoque.
+- **Categorias:** abrir e fechar os modais de criação ou edição de categorias não recarrega mais a lista desnecessariamente.
+
+---
+
+## 14/12/2026
+
+### 🚀 Novidades
+
+- **Tipos de local:** novos tipos de estabelecimento disponíveis no cadastro — **Loja de rua** e **Comercial / Empresa**.
+- **Coleta de compras:** ao aprovar uma ordem de compra, a coleta é iniciada automaticamente. Também é possível coletar, concluir e reabrir uma ordem de coleta. Se a coleta for concluída sem nenhum item coletado, a ordem é cancelada automaticamente.
+- **NF-e vinculada à ordem de compra:** a nota fiscal de entrada agora é associada automaticamente à ordem de compra correspondente pelo número do pedido.
+- **Cadastro de locais:** agora é possível cadastrar e editar diferentes locais que compartilham o mesmo CNPJ.
+
+### ✨ Melhorias
+
+- **Terminais:** ao associar um terminal, a lista exibe apenas os PDVs ativos que ainda não possuem terminal vinculado.
+
+### 🐛 Correções
+
+- **Pagamentos:** corrigida inconsistência nas configurações de pagamento do PDV e Terminal.
+
+---
+
+## 13/12/2026
+
+### 🚀 Novidades
+
+- **Fiscal:** o painel agora permite preparar devoluções de venda e de compra.
+- **Estoque:** ao registrar um lançamento de estoque, agora você pode escolher se ele deve atualizar o vínculo com o fornecedor.
+- **PDV:** nova opção para configurar a impressão do comprovante diretamente no cadastro do ponto de venda.
+- **Reconhecimento Facial:** nova área para gerenciar tablets e PINs de reconhecimento facial.
+
+### ✨ Melhorias
+
+- **Configuração de gateways de pagamento:** a tela de configuração dos meios de pagamento do App e Web foi restaurada e está funcionando normalmente.
+
+### 🐛 Correções
+
+- **NF-e de entrada:** o custo dos itens importados por nota fiscal agora considera corretamente os impostos calculados por fora.
+
+---
+
+## 12/12/2026
+
+### 🚀 Novidades
+
+- **Setup:** agora é possível enviar um e-mail de boas-vindas ao administrador durante a configuração inicial.
+- **Adquirentes:** o preenchimento das taxas do contrato com a adquirente agora conta com orientações para facilitar o processo.
+
+---
+
+## 11/12/2026
+
+### 🚀 Novidades
+
+- **Segurança:** nova seção **Segurança › Pessoas** integrada ao painel, incluindo cadastro facial e gerenciamento de rotas de acesso.
+- **Terminais:** agora é possível aprovar e gerenciar instalações de terminais diretamente pelo cadastro.
+- **Reconhecimento Facial:** nova tela para gerenciar tablets e PINs.
+
+### 🐛 Correções
+
+- **Login:** ao acessar um link direto, o sistema agora redireciona corretamente para o destino após o login.
+- **Comunicados:** corrigido um problema em que comunicados de uma conta podiam aparecer em outra.
+- **Tema escuro:** corrigida a exibição do campo de parcelas vazio e do texto digitado em campos de seleção no tema escuro.
+
+---
+
+## 10/12/2026
+
+### 🚀 Novidades
+
+- **Usuários:** nova tela unificada que reúne Usuários e Convites em um só lugar, com uma experiência mais simples e direta.
+- **Agenda:** os eventos da rede agora aparecem na agenda, em modo somente leitura.
+- **Suprimentos:** modelos de checklist que já foram respondidos não exibem mais a opção de exclusão, evitando remoções acidentais.
+
+### 🐛 Correções
+
+- **Planograma:** o indicador de quantidade nos produtos não sai mais do lugar quando o número tem vários dígitos.
+- **Planograma:** as opções de criação ficam bloqueadas até que um ponto de venda seja selecionado.
+- **Pedido de venda:** ajustado o espaçamento no formulário de criação de pedidos.
+
 ## 10/12/2026
 
 ### 🚀 Novidades
