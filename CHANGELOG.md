@@ -1,5 +1,37 @@
 # Histórico de Atualizações
 
+## 16/12/2026
+
+### 🚀 Novidades
+
+- **Fornecedores:** agora é possível configurar a disponibilidade de produtos por fornecedor e importar essas informações via planilha, agilizando o cadastro em lote.
+- **Recebimento:** uma ordem de compra agora pode receber uma nota fiscal única, com o saldo sendo baixado automaticamente após a conferência.
+
+### ✨ Melhorias
+
+- **Recebimento:** o processo de conferência agora exibe o destino da falta e permite registrar crédito do fornecedor diretamente na tela.
+
+### 🐛 Correções
+
+- **Recebimento:** corrigido um problema que afetava o indicador de baixa de estoque durante o lançamento.
+
+---
+
+## 15/12/2026
+
+### 🚀 Novidades
+
+- **Planograma:** agora é possível filtrar os produtos pelos cinco totais exibidos na lateral da tela, facilitando a análise dos itens ativos e inativos.
+- **Recebimento:** uma ordem de compra pode agora receber múltiplas notas fiscais, com o saldo sendo reduzido a cada conferência realizada.
+- **Recebimento:** adicionada a possibilidade de recusar uma entrega de forma total ou parcial diretamente no recebimento.
+
+### 🐛 Correções
+
+- **Produtos:** separadas as telas de visualização e edição de produtos; agora também é possível copiar o código de barras com um clique.
+- **Categorias:** corrigida uma instabilidade que recarregava a lista de categorias desnecessariamente ao abrir ou fechar janelas de criação e edição.
+- **Ocorrências:** corrigido um problema em que excluir um produto durante a criação de uma ocorrência apagava os demais itens da lista.
+- **Pagamentos:** corrigido um comportamento em que a opção de pagamento via Pix no PDV era desmarcada quando as credenciais da Pag.ai não estavam configuradas.
+
 ## 15/12/2026
 
 ### 🚀 Novidades
