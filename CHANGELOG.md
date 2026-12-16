@@ -4,6 +4,15 @@
 
 ### 🚀 Novidades
 
+- **Importação de disponibilidade por fornecedor:** agora é possível configurar a disponibilidade de produtos por fornecedor e importá-la diretamente via planilha, agilizando a atualização do catálogo.
+- **Catálogo, quantidades e preços via fornecedor:** o Despensinha passa a receber automaticamente o catálogo de produtos, quantidades disponíveis e preços diretamente do fornecedor, mantendo suas informações sempre atualizadas.
+- **Compensação de crédito do fornecedor:** créditos gerados pelo fornecedor agora podem ser usados para abater contas a pagar, simplificando a gestão financeira.
+- **Recebimento de nota fiscal por ordem de compra:** cada ordem de compra agora aceita o vínculo de uma nota fiscal, com o saldo da ordem sendo atualizado automaticamente após o recebimento.
+
+## 16/12/2026
+
+### 🚀 Novidades
+
 - **Fornecedores:** agora é possível configurar a disponibilidade de produtos por fornecedor e importar essas informações via planilha, agilizando o cadastro em lote.
 - **Recebimento:** uma ordem de compra agora pode receber uma nota fiscal única, com o saldo sendo baixado automaticamente após a conferência.
 
