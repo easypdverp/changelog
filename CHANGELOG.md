@@ -1,5 +1,29 @@
 # Histórico de Atualizações
 
+## 17/12/2026
+
+### 🚀 Novidades
+
+- **Compras com ofertas dos fornecedores:** ao montar um pedido de compra, o sistema agora reúne automaticamente as ofertas disponíveis dos seus fornecedores e vincula cada oferta ao produto correspondente, facilitando a escolha e comparação na hora de comprar.
+
+### 🐛 Correções
+
+- **Notificações em tempo real:** corrigido um problema em que as notificações paravam de chegar após um período de inatividade na plataforma.
+
+---
+
+## 16/12/2026
+
+### 🚀 Novidades
+
+- **Disponibilidade de fornecedores por planilha:** agora é possível configurar a disponibilidade de cada fornecedor e importar sua posição de estoque (catálogo, quantidades e preços) diretamente por meio de uma planilha, agilizando o cadastro e a atualização de informações.
+- **Compensação de crédito do fornecedor:** créditos que você possui com um fornecedor podem ser usados para abater automaticamente o valor de contas a pagar a ele, simplificando a gestão financeira.
+- **Recebimento de nota por ordem de compra:** cada ordem de compra agora recebe uma nota fiscal de forma individual, e o saldo da ordem é atualizado corretamente após o recebimento.
+
+### 🐛 Correções
+
+- **Estabilidade no caixa/terminal:** corrigido um problema que podia deixar o terminal indisponível durante a transferência de rotinas, garantindo mais estabilidade no dia a dia do ponto de venda.
+
 ## 16/12/2026
 
 ### 🚀 Novidades
