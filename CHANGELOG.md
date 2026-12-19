@@ -1,5 +1,55 @@
 # Histórico de Atualizações
 
+## 19/12/2026
+
+### 🚀 Novidades
+
+- **Compras:** A sugestão de quantidade de compra agora respeita o fracionamento configurado na unidade do produto, garantindo pedidos mais precisos.
+- **Recebimento:** Após a conferência de uma entrega, é exibido um resumo com as ações pendentes, facilitando a conclusão do processo.
+- **Compras:** As embalagens do fornecedor agora aparecem de forma diferenciada tanto na ordem de compra quanto no recebimento, tornando mais fácil identificar o que foi pedido.
+- **Recebimento:** Os lançamentos financeiros e de estoque relacionados à conferência passam a ser feitos automaticamente ao concluir o processo.
+- **Compras:** As informações de embalagem do fornecedor são mantidas desde o pedido até o recebimento, sem perda de dados no caminho.
+
+### 🐛 Correções
+
+- **Recebimento:** Ao estornar uma conferência, as contas vinculadas à nota fiscal agora são preservadas corretamente.
+- **Produtos:** Ao consultar dados e fotos pelo código de barras (GTIN/EAN), o rascunho do produto em edição não é mais perdido.
+- **Compras:** Usuários sem permissão de alteração não conseguem mais editar preferências de compra por local — o bloqueio estava faltando.
+- **Financeiro:** Ao reabrir ou remover um lançamento financeiro, os anexos e informações anteriores são mantidos corretamente.
+- **NFC-e:** O número sugerido de pedido agora é limpo corretamente ao trocar para um pedido sem empresa associada.
+
+---
+
+## 18/12/2026
+
+### 🚀 Novidades
+
+- **Recebimento:** Ao concluir a conferência, o estoque é lançado automaticamente conforme a configuração definida.
+- **Financeiro:** O módulo financeiro passa a exibir um saldo orientativo, realizar lançamentos automáticos e registrar créditos como contas a receber diretamente da nota fiscal.
+- **Recebimento:** Ao recusar uma entrega, agora é possível escolher se a operação não realizada deve ser comunicada à SEFAZ.
+- **Recebimento:** Uma conferência com estoque já lançado só pode ser estornada após o estorno do estoque, evitando inconsistências.
+
+### 🐛 Correções
+
+- **Recebimento:** Corrigido problema em que a conferência iniciava sem um depósito de destino definido.
+- **Produtos:** A busca por código de barras (GTIN/EAN) agora exibe mensagens de erro mais claras e valida o código antes de realizar a consulta.
+- **Produtos:** Consultar informações pelo GTIN/EAN não cria mais cadastros desnecessários antes de o produto ser salvo.
+- **Compras:** A sugestão de quantidade agora exibe uma explicação quando o valor é arredondado por causa do múltiplo da grade de compra.
+- **Compras:** A quantidade sugerida de compra agora aplica corretamente o múltiplo da grade e respeita o limite da falta real em estoque.
+
+---
+
+## 17/12/2026
+
+### 🚀 Novidades
+
+- **Abastecimento:** Pendências de abastecimento passam a ser exibidas e, enquanto houver tarefas em andamento para um PDV, não é possível criar uma nova lista de separação para ele.
+- **Compras:** As ofertas dos fornecedores do catálogo agora são reunidas e vinculadas automaticamente aos produtos na tela de Compras, simplificando a montagem do pedido.
+
+### 🐛 Correções
+
+- **Notificações:** Corrigido problema em que o recebimento de notificações era interrompido durante períodos de inatividade.
+
 ## 17/12/2026
 
 ### 🚀 Novidades
