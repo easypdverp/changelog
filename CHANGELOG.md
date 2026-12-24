@@ -1,5 +1,86 @@
 # Histórico de Atualizações
 
+## 24/12/2026
+
+### 🚀 Novidades
+
+- **Recebimento:** agora é possível acompanhar entregas pendentes diretamente na nota e encerrar itens que não serão mais entregues com a opção "Não vem mais".
+- **Recebimento:** ao recusar parcialmente uma nota, o sistema avisa na linha do item que o restante ficará pendente para uma entrega futura.
+- **Recebimento:** a entrega pendente do fornecedor agora aparece na conferência, junto com a direção da conta financeira vinculada.
+- **Recebimento:** entregas pendentes passam a ser consideradas como "em pedido" na sugestão de compras e na picklist, evitando pedidos duplicados.
+- **Estoque:** o lançamento de estoque agora pode ser feito de uma só vez, calculando automaticamente o fator pela quantidade digitada.
+- **Compras:** sugestão de compras e picklist agora consideram corretamente as entregas ainda pendentes dos fornecedores.
+
+### ✨ Melhorias
+
+- **Recebimento:** a lista de ordens de compras ficou mais rápida de carregar.
+- **Dashboard:** os painéis de estoque e giro carregam mais rapidamente.
+
+### 🐛 Correções
+
+- **Convites:** corrigido problema em que o aceite de convite podia registrar o mesmo usuário mais de uma vez.
+- **Estoque:** corrigido o cálculo do fator de caixa no lançamento de estoque, que em alguns casos não estava sendo encerrado corretamente.
+
+---
+
+## 23/12/2026
+
+### 🚀 Novidades
+
+- **Recebimento:** agora é possível vincular uma nota de entrada a uma ordem de compra que já existiam separadamente no sistema.
+- **Recebimento:** após a conferência da nota, é exibido um resumo com todas as ações pendentes para facilitar a finalização do processo.
+- **Recebimento:** o saldo financeiro da nota agora é exibido diretamente na tela, e é possível estornar contas individualmente.
+- **Recebimento:** é possível concluir a conferência de uma nota sem precisar lançar o estoque imediatamente.
+- **Recebimento:** itens entregues parcialmente pelo fornecedor podem ser recebidos na mesma nota em uma segunda entrega.
+- **Catálogo:** agora é possível configurar produtos substitutos por loja e acompanhar a cobertura desses substitutos durante a compra.
+- **Catálogo:** a cobertura do produto principal passa a ser monitorada até que o substituto seja vendido, garantindo reposição mais precisa.
+- **Repasses:** a situação de cada repasse e o balanço do ano ficaram disponíveis para consulta.
+- **Financeiro:** a permissão de "Estornar" agora é respeitada em qualquer tipo de estorno de conta no sistema.
+
+### ✨ Melhorias
+
+- **Recebimento:** o alerta sobre contas financeiras agora aparece apenas quando a nota é recusada, deixando o fluxo mais limpo.
+
+---
+
+## 22/12/2026
+
+### 🚀 Novidades
+
+- **Recebimento:** agora é possível acompanhar entregas pendentes da nota e encerrá-las com a opção "Não vem mais".
+- **Recebimento:** o saldo financeiro da nota passou a ser exibido na tela, com opção de estornar por conta individualmente.
+- **Financeiro:** a permissão de "Estornar" agora é exigida para qualquer estorno de conta.
+
+### 🐛 Correções
+
+- **Financeiro:** ao tentar excluir um documento que possui conta vinculada, o sistema agora avisa que é necessário estornar antes de excluir.
+
+---
+
+## 21/12/2026
+
+### 🚀 Novidades
+
+- **Compras:** agora é possível escolher a unidade de compra e revisar as quantidades por fornecedor antes de enviar o pedido.
+
+---
+
+## 20/12/2026
+
+### ✨ Melhorias
+
+- **Recebimento:** os campos de divergência foram reorganizados para facilitar a leitura, e o alerta sobre contas financeiras agora aparece apenas ao recusar a nota.
+
+---
+
+## 19/12/2026
+
+### 🚀 Novidades
+
+- **Compras:** é possível configurar o fracionamento de unidades e o sistema agora valida se a quantidade sugerida respeita essa configuração.
+- **Recebimento:** após a conferência da nota, é exibido um resumo com as ações pendentes que ainda precisam ser concluídas.
+- **Compras:** o sistema agora diferencia as embalagens do fornecedor na ordem de compra e no recebimento, facilitando a identificação dos itens.
+
 ## 19/12/2026
 
 ### 🚀 Novidades
