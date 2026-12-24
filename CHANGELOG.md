@@ -4,6 +4,29 @@
 
 ### 🚀 Novidades
 
+- **Recebimento:** Ao concluir a conferência de mercadorias, o estoque e a conta a pagar agora são lançados automaticamente, sem precisar fazer isso manualmente.
+- **Recebimento:** As entregas pendentes passaram a aparecer na conferência, facilitando o acompanhamento do que ainda falta chegar do fornecedor.
+- **Recebimento:** Agora é possível ver, em um único modal, tudo o que a conferência lançou automaticamente e realizar os lançamentos de contas de forma centralizada.
+- **Estoque:** O lançamento de documento agora é feito de uma vez só, já considerando o fator pela quantidade digitada — mais ágil e sem etapas extras.
+- **Compras:** Entregas pendentes passaram a ser contabilizadas como "em pedido" na sugestão de compras e na picklist, tornando as informações mais precisas.
+
+### ✨ Melhorias
+
+- **Recebimento:** A linha do item agora avisa quando parte da quantidade ficará pendente, deixando o processo de conferência mais transparente.
+- **Dashboard:** O painel ficou mais rápido para carregar, com melhorias de desempenho nos widgets de estoque e giro.
+- **Ordens:** A lista de ordens carrega mais rapidamente.
+
+### 🐛 Correções
+
+- **Fiscal:** Notas fiscais recusadas pela SEFAZ agora são removidas automaticamente logo após a rejeição, evitando registros desnecessários.
+- **Convites:** Corrigido um problema em que aceitar um convite podia gerar usuários duplicados no sistema.
+- **Compras:** A contagem de itens em pedido nas ordens de compra estava incorreta em alguns casos — isso foi corrigido.
+- **Estoque:** Corrigido o cálculo do fator de caixa no lançamento de documentos de estoque.
+
+## 24/12/2026
+
+### 🚀 Novidades
+
 - **Recebimento:** agora é possível acompanhar entregas pendentes diretamente na nota e encerrar itens que não serão mais entregues com a opção "Não vem mais".
 - **Recebimento:** ao recusar parcialmente uma nota, o sistema avisa na linha do item que o restante ficará pendente para uma entrega futura.
 - **Recebimento:** a entrega pendente do fornecedor agora aparece na conferência, junto com a direção da conta financeira vinculada.
