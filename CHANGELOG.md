@@ -1,5 +1,43 @@
 # Histórico de Atualizações
 
+## 25/12/2026
+
+### 🚀 Novidades
+
+- **Tela de carregamento personalizada:** a tela inicial agora exibe a identidade visual do seu ambiente ao abrir o sistema.
+
+---
+
+## 24/12/2026
+
+### 🚀 Novidades
+
+- **Recebimento de mercadorias aprimorado:**
+  - Agora é possível receber o que faltou de uma entrega anterior diretamente pelo sistema, com histórico completo das entregas vinculadas à nota.
+  - Ao concluir a conferência, o estoque e a conta a pagar são lançados automaticamente, sem precisar fazer isso manualmente.
+  - Entregas pendentes ficam visíveis durante a conferência, facilitando o acompanhamento do que ainda está por chegar.
+  - As contas geradas na conferência agora são lançadas em uma única tela, de forma mais ágil.
+  - Itens com quantidade menor do que o pedido exibem um aviso direto na linha, indicando que o restante ficará pendente.
+
+- **Estoque:** agora é possível lançar documentos de estoque de uma só vez, com o fator de conversão calculado automaticamente pela quantidade informada.
+
+- **Compras:** entregas pendentes passaram a ser consideradas no cálculo de sugestão de compra e na picklist, tornando as sugestões mais precisas.
+
+- **Troca de senha:** ao alterar a senha da sua conta, a sessão é atualizada automaticamente, sem precisar fazer login novamente.
+
+- **Convites:** ao aceitar um convite, somente um cadastro de usuário é criado, evitando duplicidades.
+
+### ✨ Melhorias
+
+- **Dashboard:** carregamento dos painéis e widgets ficou mais rápido.
+- **Lista de pedidos:** exibição da lista de ordens mais ágil, com informações de centro de operações corretamente apresentadas.
+
+### 🐛 Correções
+
+- **Notas fiscais recusadas:** notas negadas pela SEFAZ agora são removidas automaticamente do sistema logo após a recusa, sem deixar registros desnecessários.
+- **Estoque:** corrigido o cálculo do fator de conversão de caixa ao lançar documentos.
+- **Compras:** a contagem de itens em pedido estava incorreta em alguns ambientes; o problema foi corrigido.
+
 ## 24/12/2026
 
 ### 🚀 Novidades
