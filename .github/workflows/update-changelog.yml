@@ -22,10 +22,15 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # guarda a chave do robô; só jobs da main conseguem ler
+    environment: release
 
     steps:
       - name: Checkout changelog repo
         uses: actions/checkout@v4
+        with:
+          # a main só aceita push de Gabriel, Wagner e desta chave; o GITHUB_TOKEN é recusado
+          ssh-key: ${{ secrets.RELEASE_DEPLOY_KEY }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
